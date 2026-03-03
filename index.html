@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ImageFoundry | High-End CGI &amp; Architectural Visualization</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#000000",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#201b12"
+                    },
+                    fontFamily: {
+                        display: "Lexend",
+                        sans: ['Helvetica', 'Arial', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.125rem",
+                        lg: "0.25rem",
+                        xl: "0.5rem",
+                        full: "0.75rem"
+                    }
+                }
+            }
+        };
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+
+            body {
+                font-family: Helvetica, Arial, sans-serif;
+                font-weight: 400;
+            }
+
+            h1, h2, h3, h4 {
+                font-family: Helvetica, Arial, sans-serif;
+                letter-spacing: -0.02em;
+            }
+
+            h1 { font-weight: 700; }
+            h2 { font-weight: 700; }
+            h3 { font-weight: 600; }
+            h4 { font-weight: 600; }
+
+            p {
+                font-weight: 400;
+            }
+            }
+
+            .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+<header id="mainHeader" class="fixed top-0 left-0 w-full z-[9999] bg-transparent transition-all duration-300" style="position: fixed;">
+
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex items-center justify-between h-20">
+
+      <a href="/" class="flex items-center">
+        <img src="if-logo.svg" class="h-8" alt="Logo">
+      </a>
+
+      <div class="flex flex-col items-end gap-3">
+
+        <button id="topBurger" class="block transition-all duration-300 ease-in-out">
+          <div class="w-6 h-0.5 bg-white mb-1"></div>
+          <div class="w-6 h-0.5 bg-white mb-1"></div>
+          <div class="w-6 h-0.5 bg-white"></div>
+        </button>
+
+        <div id="infoBox" class="flex items-center gap-4 border border-black px-4 py-2 bg-white
+         opacity-0 translate-y-2 pointer-events-none
+         transition-all duration-300 ease-in-out">
+
+            <a href="tel:01613021580" class="text-sm font-medium text-black">
+                0161 302 1580
+            </a>
+
+            <button>
+                <div class="w-6 h-0.5 bg-black mb-1"></div>
+                <div class="w-6 h-0.5 bg-black mb-1"></div>
+                <div class="w-6 h-0.5 bg-black"></div>
+            </button>
+        </div>
+
+        <a href="#" id="contactBtn" class="border border-black px-5 py-2 text-sm font-semibold bg-white
+         opacity-0 translate-y-2 pointer-events-none
+         transition-all duration-300 ease-in-out">
+            Contact Us
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</header>
+<main>
+<section class="relative min-h-screen flex items-center">
+
+  <div class="absolute inset-0">
+    <div class="absolute inset-0 bg-black/60"></div>
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+         class="w-full h-full object-cover">
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 py-32">
+    <div class="max-w-3xl">
+
+      <h1 class="text-6xl md:text-7xl text-white leading-tight mb-8">
+        Sell Properties Faster.<br>
+        CGI That Drives ROI.
+      </h1>
+
+      <p class="text-lg md:text-xl text-neutral-300 leading-relaxed mb-12">
+        High-end architectural visualization for developers who cannot afford to wait.
+        Transform blueprints into buyer-ready assets in days, not weeks.
+      </p>
+
+      <div class="flex gap-6">
+        <a href="#" class="bg-black text-white px-8 py-4 font-medium hover:bg-neutral-800 transition">
+          Start Your Quote
+        </a>
+        <a href="#" class="border border-white text-white px-8 py-4 font-medium hover:bg-white hover:text-black transition">
+          View Recent Work
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-32 border-t border-neutral-200 bg-white">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="max-w-3xl mb-20">
+      <h2 class="text-4xl md:text-5xl mb-6">
+        Bridging the Marketing Gap
+      </h2>
+      <p class="text-lg text-neutral-600 leading-relaxed">
+        Our CGI solves the biggest challenges property developers face
+        when marketing projects off-plan.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-16">
+
+      <div class="border border-neutral-200 p-12">
+        <h3 class="text-xl mb-4">Speed to Market</h3>
+        <p class="text-neutral-600 leading-relaxed">
+          Launch your marketing campaign months earlier and secure deposits before completion.
+        </p>
+      </div>
+
+      <div class="border border-neutral-200 p-12">
+        <h3 class="text-xl mb-4">Unmatched Realism</h3>
+        <p class="text-neutral-600 leading-relaxed">
+          Photorealistic CGI builds trust and increases buyer confidence.
+        </p>
+      </div>
+
+      <div class="border border-neutral-200 p-12">
+        <h3 class="text-xl mb-4">Proven ROI</h3>
+        <p class="text-neutral-600 leading-relaxed">
+          High-quality visuals directly correlate with higher asking prices and faster sales.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="py-0">
+
+  <div class="relative min-h-screen flex items-center">
+    <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471"
+         class="absolute inset-0 w-full h-full object-cover brightness-50">
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6">
+      <div class="max-w-xl">
+        <h2 class="text-6xl md:text-7xl text-white leading-tight mb-6">
+          Exterior Renders
+        </h2>
+        <p class="text-neutral-300 mb-8 leading-relaxed">
+          Impactful hero imagery designed to elevate your development marketing.
+        </p>
+        <a href="#" class="border border-white text-white px-8 py-4 hover:bg-white hover:text-black transition">
+          Explore Exteriors
+        </a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="py-32 bg-black text-white">
+
+  <div class="max-w-4xl mx-auto text-center px-6">
+
+    <h2 class="text-4xl md:text-5xl mb-8">
+      Ready to sell your project off-plan?
+    </h2>
+
+    <p class="text-lg text-neutral-400 mb-12">
+      Get a tailored quote within 48 hours and see how we can transform your development marketing.
+    </p>
+
+    <a href="#" class="bg-white text-black px-10 py-4 font-medium hover:bg-neutral-200 transition">
+      Request a Fast Quote
+    </a>
+
+  </div>
+</section>
+</main>
+<footer class="bg-black text-neutral-400">
+
+  <div class="max-w-7xl mx-auto px-6 py-24">
+
+    <div class="grid md:grid-cols-4 gap-16">
+
+      <div class="md:col-span-2">
+        <h4 class="text-white text-lg mb-6">
+          ImageFoundry
+        </h4>
+
+        <p class="max-w-md text-sm leading-relaxed mb-8">
+          High-end architectural visualisation studio helping property developers
+          and architects bring projects to market with clarity and impact.
+        </p>
+
+        <div class="text-sm space-y-2">
+          <p>0161 302 1580</p>
+          <p>info@imagefoundry.co.uk</p>
+        </div>
+      </div>
+
+      <div>
+        <h5 class="text-white text-sm mb-6">
+          Services
+        </h5>
+        <ul class="space-y-4 text-sm">
+          <li><a href="#" class="hover:text-white transition">Exterior CGI</a></li>
+          <li><a href="#" class="hover:text-white transition">Interior CGI</a></li>
+          <li><a href="#" class="hover:text-white transition">3D Floorplans</a></li>
+          <li><a href="#" class="hover:text-white transition">Animation</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="text-white text-sm mb-6">
+          Company
+        </h5>
+        <ul class="space-y-4 text-sm">
+          <li><a href="#" class="hover:text-white transition">Portfolio</a></li>
+          <li><a href="#" class="hover:text-white transition">About</a></li>
+          <li><a href="#" class="hover:text-white transition">Process</a></li>
+          <li><a href="#" class="hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-neutral-800 mt-20 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-neutral-500">
+      <p>
+        © 2024 ImageFoundry. All rights reserved.
+      </p>
+
+      <div class="flex gap-6 mt-4 md:mt-0">
+        <a href="#" class="hover:text-white transition">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
